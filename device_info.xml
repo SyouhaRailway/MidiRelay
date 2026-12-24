@@ -1,0 +1,5 @@
+<devices>
+    <device name="MIDI Relay" manufacturer="Example" product="MIDI Relay Player">
+        <output-port name="Virtual MIDI Out"/>
+    </device>
+</devices>
